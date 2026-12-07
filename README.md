@@ -1,23 +1,7 @@
-# Sarah Khalid — AI Portfolio
-
-A responsive personal portfolio showcasing selected Artificial Intelligence, Machine Learning, and software projects.
-
-## View locally
-
-Open `index.html` in a browser. Keep the `assets`, `projects`, and HTML files in their existing folders so all images and links load correctly.
-
-## Publish with GitHub Pages
-
-1. Upload **the contents of this folder** to the root of your GitHub repository (not the ZIP file itself).
-2. In the repository, open **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select `main` and `/ (root)`, then save.
-5. Wait for GitHub Pages to publish the site.
-
-## Project note
-
-MoodVision is documented from the graduation-project report and includes real interface screenshots. Other project pages are portfolio summaries; add original notebooks, source code, and verified project details before presenting them as fully reproducible projects.
-
-## Privacy
-
-Do not upload children's original drawings, personal records, database dumps, credentials, or private model files to a public repository.
+[README.md](https://github.com/user-attachments/files/35957741/README.md)
+[allergen-recommendation.html](https://github.com/user-attachments/files/35957742/allergen-recommendation.html)
+[moodvision.html](https://github.com/user-attachments/files/35957755/moodvision.html)
+[styles.css](https://github.com/user-attachments/files/35957753/styles.css)
+[titanic-prediction.html](https://github.com/user-attachments/files/35957752/titanic-prediction.html)
+[habit-tracker.html](https://github.com/user-attachments/files/35957750/habit-tracker.html)
+[fitness-chatbot.html](https://github.com/user-attachments/files/35957744/fitness-chatbot.html)
