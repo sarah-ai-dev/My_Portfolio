@@ -1,7 +1,1 @@
-[README.md](https://github.com/user-attachments/files/35958296/README.md)
-[allergen-recommendation.html](https://github.com/user-attachments/files/35958297/allergen-recommendation.html)
-[moodvision.html](https://github.com/user-attachments/files/35958306/moodvision.html)
-[styles.css](https://github.com/user-attachments/files/35958304/styles.css)
-[titanic-prediction.html](https://github.com/user-attachments/files/35958302/titanic-prediction.html)
-[habit-tracker.html](https://github.com/user-attachments/files/35958300/habit-tracker.html)
-[fitness-chatbot.html](https://github.com/user-attachments/files/35958298/fitness-chatbot.html)
+
